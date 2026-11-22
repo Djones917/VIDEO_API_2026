@@ -6,4 +6,8 @@ const currentTime = document.getElementById('current-time');
 
 play.addEventListener('click', ()=> video.play());
 pause.addEventListener('click', ()=> video.pause());
+stop.addEventListener('click', ()=> {
+    video.pause();
+    video.currentTime = 0;
+});
 
