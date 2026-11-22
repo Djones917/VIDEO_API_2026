@@ -5,3 +5,5 @@ const stop = document.getElementById('stop');
 const currentTime = document.getElementById('current-time');
 
 play.addEventListener('click', ()=> video.play());
+pause.addEventListener('click', ()=> video.pause());
+
