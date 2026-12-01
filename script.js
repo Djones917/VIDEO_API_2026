@@ -11,3 +11,4 @@ stop.addEventListener('click', ()=> {
     video.currentTime = 0;
 });
 
+video.addEventListener('timeupdate', ()=> currentTime.innerText);
